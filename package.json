@@ -1,0 +1,29 @@
+{
+  "name": "comercioelectronico-backend-300h",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BCortes304/ComercioElectronico-backend-300h.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/BCortes304/ComercioElectronico-backend-300h/issues"
+  },
+  "homepage": "https://github.com/BCortes304/ComercioElectronico-backend-300h#readme",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.17.1",
+    "multer": "^2.0.2"
+  }
+}

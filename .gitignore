@@ -1,0 +1,9 @@
+# Dependencias
+node_modules/
+
+# Configuración
+.env
+
+# Otros
+.DS_Store
+

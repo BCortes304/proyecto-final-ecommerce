@@ -1,0 +1,17 @@
+<!-- <h1>olvidecontraseña</h1>
+<button routerLink="/">Volver a Página principal</button> -->
+<!-- <a routerLink="/olvidecontrasena" class="txt2">Usuario / Contraseña?</a> -->
+ <div class="login-background">
+    <div class="contenedor">
+        <h2>¿Olvidaste tu contraseña?</h2>
+        <p>Ingresa tu correo electrónico y te enviaremos instrucciones para recuperarla.</p>
+        <form (ngSubmit)="enviarRestablecimiento()">
+        <input type="email" placeholder="Correo electrónico" required [(ngModel)]="email" name="email">
+        <button type="submit" class="btn-recuperar">Recuperar Contraseña</button>
+        </form>
+        <a routerLink="/login"  class="volver">Volver al inicio de sesión</a>
+    </div>
+  </div>
+
+  <!-- <style>
+ </style> -->
